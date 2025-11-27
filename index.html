@@ -1,0 +1,604 @@
+<!DOCTYPE html>
+<html lang="uz">
+
+<head>
+	<meta charset="UTF-8" />
+	<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+	<title>Ko'charov Anvar | Fullstack Developer</title>
+	<meta name="description"
+		content="Ko'charov Anvar – Fullstack dasturchi. Zamonaviy, xavfsiz va samarali web saytlar, Telegram botlar va mobil ilovalar yaratuvchisi." />
+	<link rel="stylesheet" href="styles.css" />
+	<link rel="preconnect" href="https://fonts.googleapis.com" />
+	<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+	<link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet" />
+	<script src="https://unpkg.com/gsap@3/dist/gsap.min.js" defer></script>
+	<script src="https://unpkg.com/gsap@3/dist/ScrollTrigger.min.js" defer></script>
+	<script src="main.js" type="module" defer></script>
+</head>
+
+<body>
+	<div class="page-loader" id="page-loader">
+		<div class="loader-logo">KA</div>
+		<div class="loader-bar">
+			<div class="loader-bar-fill"></div>
+		</div>
+		<p class="loader-text" data-i18n="loader.text">Tizim ishga tushirilmoqda...</p>
+	</div>
+
+	<div class="app" id="app">
+		<header class="site-header glass">
+			<div class="container header-inner">
+				<div class="brand">
+					<div class="brand-mark">KA</div>
+					<div class="brand-text">
+						<span class="brand-name">Ko'charov Anvar</span>
+						<span class="brand-role" data-i18n="header.role">Fullstack Developer</span>
+					</div>
+				</div>
+				<nav class="nav">
+					<button class="nav-toggle" id="nav-toggle" aria-label="Menu">
+						<span></span><span></span>
+					</button>
+					<ul class="nav-links" id="nav-links">
+						<li><a href="#hero" data-i18n="nav.home" class="nav-link active">Bosh sahifa</a></li>
+						<li><a href="#about" data-i18n="nav.about" class="nav-link">Men haqimda</a></li>
+						<li><a href="#projects" data-i18n="nav.projects" class="nav-link">Loyihalar</a></li>
+						<li><a href="#stack" data-i18n="nav.stack" class="nav-link">Texnologiyalar</a></li>
+						<li><a href="#lab" data-i18n="nav.lab" class="nav-link">Foydali sahifa</a></li>
+						<li><a href="#contact" data-i18n="nav.contact" class="nav-link">Aloqa</a></li>
+					</ul>
+				</nav>
+				<div class="header-controls">
+					<div class="lang-switcher" id="lang-switcher" aria-label="Tilni almashtirish">
+						<button data-lang="uz" class="lang-btn active">UZ</button>
+						<button data-lang="ru" class="lang-btn">RU</button>
+						<button data-lang="en" class="lang-btn">EN</button>
+						<button data-lang="kz" class="lang-btn">QZ</button>
+						<button data-lang="de" class="lang-btn">DE</button>
+					</div>
+					<button class="theme-toggle" id="theme-toggle" aria-label="Tungi/Kunduzgi rejim">
+						<span class="theme-icon theme-icon-sun">☀</span>
+						<span class="theme-icon theme-icon-moon">🌙</span>
+					</button>
+				</div>
+			</div>
+		</header>
+
+		<main>
+			<!-- HERO -->
+			<section class="section hero" id="hero">
+				<div class="hero-bg"></div>
+				<div class="container hero-grid">
+					<div class="hero-content">
+						<p class="hero-kicker" data-i18n="hero.kicker">
+							Fullstack dasturchi · Web · Telegram bot · Mobil ilova
+						</p>
+						<h1 class="hero-title">
+							<span data-i18n="hero.title.line1">Zamonaviy, xavfsiz</span>
+							<span class="accent-gradient" data-i18n="hero.title.line2">va samarali yechimlar</span>
+						</h1>
+						<p class="hero-subtitle" data-i18n="hero.subtitle">
+							React, TypeScript, Node.js, Express, MongoDB, MySQL, Firebase va zamonaviy UI
+							texnologiyalari yordamida biznesingiz va g'oyalaringiz uchun ishonchli tizimlar
+							yarataman.
+						</p>
+						<div class="hero-actions">
+							<a href="#projects" class="btn primary" data-i18n="hero.cta.primary">Loyihalarni ko'rish</a>
+							<a href="#contact" class="btn ghost" data-i18n="hero.cta.secondary">Muloqot qilish</a>
+						</div>
+						<div class="hero-meta">
+							<div class="meta-item">
+								<span class="meta-label" data-i18n="hero.meta.location.label">Hudud</span>
+								<span class="meta-value" data-i18n="hero.meta.location.value">Surxondaryo, O'zbekiston</span>
+							</div>
+							<div class="meta-item">
+								<span class="meta-label" data-i18n="hero.meta.experience.label">Tajribam</span>
+								<span class="meta-value" data-i18n="hero.meta.experience.value">Fullstack amaliy loyihalar</span>
+							</div>
+							<div class="meta-item">
+								<span class="meta-label" data-i18n="hero.meta.focus.label">Yo'nalish</span>
+								<span class="meta-value" data-i18n="hero.meta.focus.value">Kiberxavfsizlik & ta'lim tizimlari</span>
+							</div>
+						</div>
+						<div class="hero-links">
+							<a href="https://github.com/anvar4" target="_blank" rel="noreferrer" class="chip">GitHub</a>
+							<a href="https://t.me/AnvarKucharov" target="_blank" rel="noreferrer" class="chip">Telegram</a>
+							<a href="https://www.linkedin.com/" target="_blank" rel="noreferrer" class="chip">LinkedIn</a>
+							<a href="https://cybersafeuz.web.app" target="_blank" rel="noreferrer" class="chip important"
+								data-i18n="hero.cyberSafe">
+								CyberSafeUZ platformasi
+							</a>
+						</div>
+					</div>
+					<div class="hero-visual">
+						<div class="hero-card glass">
+							<p class="hero-tag" data-i18n="hero.tag">Real amaliy tizimlar muallifi</p>
+							<div class="hero-orbit">
+								<div class="orbit orbit-1">
+									<span>React</span>
+									<span>TypeScript</span>
+									<span>Node.js</span>
+								</div>
+								<div class="orbit orbit-2">
+									<span>Firebase</span>
+									<span>MongoDB</span>
+									<span>MySQL</span>
+								</div>
+								<div class="orbit orbit-3">
+									<span>Tailwind</span>
+									<span>REST API</span>
+									<span>Security</span>
+								</div>
+								<div class="hero-avatar">
+									<div class="avatar-ring"></div>
+									<div class="avatar-core">
+										<img class="avatar-image" src="cropped-723.jpg" alt="Anvar Ko'charov">
+									</div>
+								</div>
+							</div>
+							<div class="hero-stats">
+								<div class="stat">
+									<span class="stat-value">5+</span>
+									<span class="stat-label" data-i18n="hero.stats.projects">Yirik tizimlar</span>
+								</div>
+								<div class="stat">
+									<span class="stat-value">3</span>
+									<span class="stat-label" data-i18n="hero.stats.domains">Yo'nalish: web, bot, mobil</span>
+								</div>
+								<div class="stat">
+									<span class="stat-value">24/7</span>
+									<span class="stat-label" data-i18n="hero.stats.support">Qo'llab-quvvatlash</span>
+								</div>
+							</div>
+						</div>
+					</div>
+				</div>
+			</section>
+
+			<!-- ABOUT -->
+			<section class="section" id="about">
+				<div class="container section-inner">
+					<header class="section-header">
+						<p class="section-kicker" data-i18n="about.kicker">Men haqimda</p>
+						<h2 class="section-title" data-i18n="about.title">Fullstack dasturchi va tizimlar muallifi</h2>
+						<p class="section-subtitle" data-i18n="about.subtitle">
+							Men Ko'charov Anvarman. 2004-yil iyun oyida Surxondaryo viloyatida tug'ilganman. Mening
+							maqsadim — bizneslar va ta'lim muassasalari uchun avtomatlashtirilgan, xavfsiz va foydalanuvchi
+							uchun qulay tizimlar yaratish.
+						</p>
+					</header>
+					<div class="about-grid">
+						<div class="about-block glass">
+							<h3 data-i18n="about.focus.title">Nimalar yarataman?</h3>
+							<ul class="bullet-list">
+								<li data-i18n="about.focus.web">
+									Zamonaviy, xavfsiz va samarali web saytlar va web ilovalar
+								</li>
+								<li data-i18n="about.focus.bot">Telegram botlar (avtomatlashtirilgan xizmatlar)</li>
+								<li data-i18n="about.focus.mobile">Mobil ilovalar (kross-platform yoki web-based)</li>
+								<li data-i18n="about.focus.admin">
+									Admin panellar, hisobotlar, infografikalar va monitoring tizimlari
+								</li>
+							</ul>
+						</div>
+						<div class="about-block glass">
+							<h3 data-i18n="about.stack.title">Ishlaydigan texnologiyalarim</h3>
+							<div class="tag-groups">
+								<div>
+									<h4>Frontend</h4>
+									<div class="tag-row">
+										<span class="tag">React</span>
+										<span class="tag">TypeScript</span>
+										<span class="tag">HTML</span>
+										<span class="tag">CSS</span>
+										<span class="tag">TailwindCSS</span>
+									</div>
+								</div>
+								<div>
+									<h4>Backend</h4>
+									<div class="tag-row">
+										<span class="tag">Node.js</span>
+										<span class="tag">Express.js</span>
+										<span class="tag">REST API</span>
+									</div>
+								</div>
+								<div>
+									<h4>Ma'lumotlar bazasi</h4>
+									<div class="tag-row">
+										<span class="tag">MongoDB</span>
+										<span class="tag">MySQL</span>
+										<span class="tag">Firebase</span>
+									</div>
+								</div>
+							</div>
+						</div>
+						<div class="about-block glass">
+							<h3 data-i18n="about.security.title">Kiberxavfsizlik va ta'lim</h3>
+							<p data-i18n="about.security.text">
+								CyberSafeUZ kabi ta'lim platformalari orqali foydalanuvchilarga kiberxavfsizlik bo'yicha
+								interaktiv ta'lim tizimlari yarataman. Testlar, reyting, real vaqt statistika va
+								progressni kuzatish imkoniyatlari bilan.
+							</p>
+							<a href="https://cybersafeuz.web.app" target="_blank" rel="noreferrer" class="btn subtle"
+								data-i18n="about.security.cta">
+								CyberSafeUZ platformasini ochish
+							</a>
+						</div>
+					</div>
+				</div>
+			</section>
+
+			<!-- PROJECTS -->
+			<section class="section alt" id="projects">
+				<div class="container section-inner">
+					<header class="section-header">
+						<p class="section-kicker" data-i18n="projects.kicker">Mening loyihalarim</p>
+						<h2 class="section-title" data-i18n="projects.title">
+							Real biznes va tashkilotlar uchun amaliy tizimlar
+						</h2>
+						<p class="section-subtitle" data-i18n="projects.subtitle">
+							Quyida men yaratgan ayrim amaliy loyihalar bilan tanishishingiz mumkin.
+						</p>
+					</header>
+					<div class="projects-grid">
+						<article class="project-card glass" data-project-tag="edu">
+							<div class="project-tag">Edu · Security</div>
+							<h3 data-i18n="projects.items.cyber.title">Kiberxavfsizlik o'quv platformasi</h3>
+							<p data-i18n="projects.items.cyber.desc">
+								React + Firebase asosida yaratilgan ko'p funksiyali ta'lim tizimi. Interaktiv darslar,
+								bosqichma-bosqich topshiriqlar, testlar va foydalanuvchi progressini kuzatish.
+							</p>
+							<ul class="pill-list">
+								<li>React</li>
+								<li>Firebase</li>
+								<li>Auth</li>
+								<li>Realtime DB</li>
+							</ul>
+							<footer class="project-footer">
+								<a href="https://cybersafeuz.web.app" target="_blank" rel="noreferrer" class="btn tiny"
+									data-i18n="projects.items.cyber.link">
+									CyberSafeUZ sayti
+								</a>
+							</footer>
+						</article>
+
+						<article class="project-card glass" data-project-tag="edu">
+							<div class="project-tag">Edu</div>
+							<h3 data-i18n="projects.items.test.title">Test yechish tizimi</h3>
+							<p data-i18n="projects.items.test.desc">
+								Interaktiv testlar, statistikalar va real vaqt natijalari bilan ta'lim markazlari va
+								platformalar uchun mo'ljallangan tizim.
+							</p>
+							<ul class="pill-list">
+								<li>React</li>
+								<li>Node.js</li>
+								<li>REST API</li>
+							</ul>
+						</article>
+
+						<article class="project-card glass" data-project-tag="portfolio">
+							<div class="project-tag">Portfolio</div>
+							<h3 data-i18n="projects.items.portfolio.title">Portfolio sayti</h3>
+							<p data-i18n="projects.items.portfolio.desc">
+								Frontend dasturchi uchun zamonaviy, animatsiyalarga boy va responsiv portfolio sayti.
+							</p>
+							<ul class="pill-list">
+								<li>React</li>
+								<li>Framer Motion</li>
+								<li>TailwindCSS</li>
+							</ul>
+						</article>
+
+						<article class="project-card glass" data-project-tag="business">
+							<div class="project-tag">Biznes</div>
+							<h3 data-i18n="projects.items.eedu.title">E-edu</h3>
+							<p data-i18n="projects.items.eedu.desc">
+								Online o'quv markazi tizimi. O'quv markazni to'liq boshqarish: o'quvchilar, guruhlar,
+								to'lovlar, natijalar va hisobotlar.
+							</p>
+							<ul class="pill-list">
+								<li>Node.js</li>
+								<li>Express</li>
+								<li>MongoDB</li>
+							</ul>
+						</article>
+
+						<article class="project-card glass" data-project-tag="business">
+							<div class="project-tag">Retail</div>
+							<h3 data-i18n="projects.items.santex.title">Santex.uz</h3>
+							<p data-i18n="projects.items.santex.desc">
+								Santexnika do'konini onlayn boshqarish tizimi: savdolar, xarajatlar, tushumlar, ombor va onlayn
+								buyurtmalarni nazorat qilish.
+							</p>
+							<ul class="pill-list">
+								<li>Fullstack</li>
+								<li>REST API</li>
+								<li>Analytics</li>
+							</ul>
+						</article>
+
+						<article class="project-card glass" data-project-tag="gov">
+							<div class="project-tag">Gov · Utility</div>
+							<h3 data-i18n="projects.items.suvoq.title">Suvoqava Saraosiyo</h3>
+							<p data-i18n="projects.items.suvoq.desc">
+								Saraosiyo tumanidagi Suvoqava tashkiloti tizimini avtomatlashtirish: to'lovlar, tushumlar,
+								iste'molchilar soni va elektron hisobotlar hamda infografikalar.
+							</p>
+							<ul class="pill-list">
+								<li>Admin panel</li>
+								<li>Charts</li>
+								<li>RBAC</li>
+							</ul>
+						</article>
+					</div>
+				</div>
+			</section>
+
+			<!-- STACK / SERVICES -->
+			<section class="section" id="stack">
+				<div class="container section-inner">
+					<header class="section-header">
+						<p class="section-kicker" data-i18n="stack.kicker">Xizmatlar va stack</p>
+						<h2 class="section-title" data-i18n="stack.title">Siz uchun qanday qiymat bera olaman?</h2>
+						<p class="section-subtitle" data-i18n="stack.subtitle">
+							Web tizimlar, botlar va mobil ilovalar orqali biznesingizni avtomatlashtirish va
+							o'lchab bo'ladigan natijalar berishga yordam beraman.
+						</p>
+					</header>
+					<div class="stack-layout">
+						<div class="stack-columns">
+							<div class="stack-card glass">
+								<h3 data-i18n="stack.services.architecture.title">Arxitektura va dizayn</h3>
+								<ul class="bullet-list compact">
+									<li data-i18n="stack.services.architecture.item1">
+										Tizim arxitekturasini rejalashtirish (microservices, monolith, modular)
+									</li>
+									<li data-i18n="stack.services.architecture.item2">
+										Ma'lumotlar bazasi dizayni (MongoDB, MySQL, Firebase)
+									</li>
+									<li data-i18n="stack.services.architecture.item3">
+										REST API dizayni va dokumentatsiyasi
+									</li>
+								</ul>
+							</div>
+							<div class="stack-card glass">
+								<h3 data-i18n="stack.services.dev.title">Rivojlantirish</h3>
+								<ul class="bullet-list compact">
+									<li data-i18n="stack.services.dev.item1">
+										Frontend (React, TypeScript, TailwindCSS) va mobilga mos UI
+									</li>
+									<li data-i18n="stack.services.dev.item2">
+										Backend (Node.js, Express) va xavfsiz autentifikatsiya
+									</li>
+									<li data-i18n="stack.services.dev.item3">
+										Telegram botlar va integratsiyalar (billing, webhook)
+									</li>
+								</ul>
+							</div>
+							<div class="stack-card glass">
+								<h3 data-i18n="stack.services.care.title">Monitoring va qo'llab-quvvatlash</h3>
+								<ul class="bullet-list compact">
+									<li data-i18n="stack.services.care.item1">
+										Hisobotlar, dashboardlar va grafik infografikalar
+									</li>
+									<li data-i18n="stack.services.care.item2">
+										Optimallashtirish, xavfsizlik va zaxira nusxalar
+									</li>
+									<li data-i18n="stack.services.care.item3">
+										Uzoq muddatli texnik support va yangilanishlar
+									</li>
+								</ul>
+							</div>
+						</div>
+						<aside class="stack-aside glass">
+							<h3 data-i18n="stack.highlight.title">Nima uchun aynan men?</h3>
+							<ul class="checklist">
+								<li data-i18n="stack.highlight.item1">
+									Real tashkilotlar va bizneslar uchun ishlab turgan tizimlar tajribasi
+								</li>
+								<li data-i18n="stack.highlight.item2">
+									Kiberxavfsizlik tamoyillariga asoslangan yechimlar
+								</li>
+								<li data-i18n="stack.highlight.item3">
+									To'liq sikl: g'oyadan ishga tushirish va qo'llab-quvvatlashgacha
+								</li>
+								<li data-i18n="stack.highlight.item4">
+									O'zbek, rus, ingliz, qozoq va nemis tillarida muloqot qilish imkoniyati (yozma)
+								</li>
+							</ul>
+						</aside>
+					</div>
+				</div>
+			</section>
+
+			<!-- LAB / USEFUL PAGE -->
+			<section class="section alt" id="lab">
+				<div class="container section-inner">
+					<header class="section-header">
+						<p class="section-kicker" data-i18n="lab.kicker">Foydali sahifa</p>
+						<h2 class="section-title" data-i18n="lab.title">
+							Kiberxavfsizlik va developerlar uchun mini-laboratoriya
+						</h2>
+						<p class="section-subtitle" data-i18n="lab.subtitle">
+							Ushbu bo'lim mening portfolio saytimgina emas, foydalanuvchi uchun ham qadriyat bersin
+							degan maqsadda yaratilgan. Quyida real vaqt kalkulyatorlar va xavfsizlik bo'yicha
+							tezkor tekshiruvlar mavjud.
+						</p>
+					</header>
+					<div class="lab-grid">
+						<div class="lab-card glass">
+							<h3 data-i18n="lab.password.title">Parol kuchini tekshirish</h3>
+							<p class="lab-help" data-i18n="lab.password.help">
+								Parolingizni shu yerga yozmang, faqat test uchun o'xshash tuzilma kiriting. Hisoblagich
+								sizga qanday parollar kuchli ekanini ko'rsatib beradi.
+							</p>
+							<div class="field-group">
+								<label for="password-input" data-i18n="lab.password.label">Parol namunasi</label>
+								<input id="password-input" type="password" autocomplete="off" placeholder="M: MyS3cure!Pass_2025" />
+							</div>
+							<div class="password-meter">
+								<div class="password-meter-bar">
+									<span class="password-meter-fill" id="password-meter-fill"></span>
+								</div>
+								<div class="password-meter-label" id="password-meter-label"></div>
+								<ul class="password-tips">
+									<li data-i18n="lab.password.tip1">
+										Kamida 12 ta belgidan iborat bo'lsin (raqam, harf va maxsus belgilar)
+									</li>
+									<li data-i18n="lab.password.tip2">
+										Hech qachon bir xil paroldan bir nechta sayt uchun foydalanmang
+									</li>
+									<li data-i18n="lab.password.tip3">
+										Imkon qadar ikki faktorli autentifikatsiyani yoqing
+									</li>
+								</ul>
+							</div>
+						</div>
+
+						<div class="lab-card glass">
+							<h3 data-i18n="lab.focus.title">O'quv rejasini tuzish (developerlar uchun)</h3>
+							<p class="lab-help" data-i18n="lab.focus.help">
+								Haftalik bo'sh vaqtingizni kiritib, qaysi yo'nalish uchun nechta soat ajrata
+								olishingizni ko'ring. Bu oddiy, lekin foydali rejalashtiruvchi.
+							</p>
+							<div class="field-grid">
+								<div class="field-group">
+									<label for="hours-input" data-i18n="lab.focus.labelHours">Haftalik bo'sh soat</label>
+									<input id="hours-input" type="number" min="1" max="80" value="10" />
+								</div>
+								<div class="field-group">
+									<label for="goal-select" data-i18n="lab.focus.labelGoal">Maqsad</label>
+									<select id="goal-select">
+										<option value="frontend" data-i18n="lab.focus.goal.frontend">
+											Frontend (React, UI)
+										</option>
+										<option value="backend" data-i18n="lab.focus.goal.backend">
+											Backend (Node.js, API)
+										</option>
+										<option value="security" data-i18n="lab.focus.goal.security">
+											Kiberxavfsizlik
+										</option>
+										<option value="fullstack" data-i18n="lab.focus.goal.fullstack">
+											Fullstack (hammasi)
+										</option>
+									</select>
+								</div>
+							</div>
+							<button class="btn small" id="plan-generate-btn" data-i18n="lab.focus.button">
+								Reja tuzish
+							</button>
+							<div class="lab-plan" id="lab-plan"></div>
+						</div>
+
+						<div class="lab-card glass">
+							<h3 data-i18n="lab.cyber.title">Kiberxavfsizlikdan boshlamoqchimisiz?</h3>
+							<p data-i18n="lab.cyber.text">
+								CyberSafeUZ — bu kiberxavfsizlik bo'yicha interaktiv platforma bo'lib, unda real
+								topshiriqlar, savollar va nazariy materiallar mavjud. Agar bu yo'nalishda
+								qiziqsangiz, boshlash uchun juda qulay nuqta.
+							</p>
+							<a href="https://cybersafeuz.web.app" target="_blank" rel="noreferrer" class="btn primary small"
+								data-i18n="lab.cyber.cta">
+								CyberSafeUZ sayti
+							</a>
+						</div>
+					</div>
+				</div>
+			</section>
+
+			<!-- CONTACT -->
+			<section class="section" id="contact">
+				<div class="container section-inner">
+					<header class="section-header">
+						<p class="section-kicker" data-i18n="contact.kicker">Aloqa</p>
+						<h2 class="section-title" data-i18n="contact.title">
+							Keling, birgalikda kuchli tizim yaratamiz
+						</h2>
+						<p class="section-subtitle" data-i18n="contact.subtitle">
+							G'oyangiz bormi? Web sayt, Telegram bot, mobil ilova yoki murakkab admin panel bo'lsin —
+							texnik qismini men o'ylayman. Siz esa biznesingizga e'tibor qaratasiz.
+						</p>
+					</header>
+					<div class="contact-layout">
+						<div class="contact-card glass">
+							<h3 data-i18n="contact.form.title">Qisqa brif</h3>
+							<p class="contact-hint" data-i18n="contact.form.hint">
+								Quyidagi ma'lumotlarni to'ldirib, menga yuboring. Men siz bilan imkon qadar tez
+								bog'lanaman.
+							</p>
+							<form id="contact-form">
+								<div class="field-group">
+									<label for="name" data-i18n="contact.form.name">Ismingiz</label>
+									<input id="name" name="name" required placeholder="Ism" />
+								</div>
+								<div class="field-group">
+									<label for="telegram" data-i18n="contact.form.telegram">Telegram username</label>
+									<input id="telegram" name="telegram" placeholder="@username" />
+								</div>
+								<div class="field-group">
+									<label for="project-type" data-i18n="contact.form.type">Loyiha turi</label>
+									<select id="project-type" name="projectType">
+										<option value="web" data-i18n="contact.form.type.web">Web sayt / Web ilova</option>
+										<option value="bot" data-i18n="contact.form.type.bot">Telegram bot</option>
+										<option value="mobile" data-i18n="contact.form.type.mobile">Mobil ilova</option>
+										<option value="system" data-i18n="contact.form.type.system">
+											To'liq boshqaruv tizimi (CRM, ERP va h.k.)
+										</option>
+									</select>
+								</div>
+								<div class="field-group">
+									<label for="message" data-i18n="contact.form.message">Qisqacha izoh</label>
+									<textarea id="message" name="message" rows="4"
+										placeholder="Loyihangiz haqida qisqacha yozing..."></textarea>
+								</div>
+								<button type="submit" class="btn primary full" data-i18n="contact.form.submit">
+									Brief yaratish
+								</button>
+								<p class="contact-note" id="contact-note"></p>
+							</form>
+						</div>
+						<aside class="contact-aside glass">
+							<h3 data-i18n="contact.direct.title">To'g'ridan-to'g'ri bog'lanish</h3>
+							<ul class="contact-links">
+								<li>
+									<span>Email</span>
+									<a href="mailto:anvarkucharov4@gmail.com">anvarkucharov4@gmail.com</a>
+								</li>
+								<li>
+									<span>Telegram</span>
+									<a href="https://t.me/AnvarKucharov" target="_blank" rel="noreferrer">@AnvarKucharov</a>
+								</li>
+								<li>
+									<span>GitHub</span>
+									<a href="https://github.com/anvar4" target="_blank" rel="noreferrer">github.com/anvar4</a>
+								</li>
+								<li>
+									<span>LinkedIn</span>
+									<a href="https://www.linkedin.com/" target="_blank" rel="noreferrer">linkedin.com/in/anvar-kucharov-4b135b2a0/</a>
+								</li>
+							</ul>
+							<p class="contact-extra" data-i18n="contact.direct.extra">
+								Kontakt ma'lumotlari o'rniga o'zingizning haqiqiy email, Telegram va GitHub
+								profilingizni yozishingiz mumkin.
+							</p>
+						</aside>
+					</div>
+				</div>
+			</section>
+		</main>
+
+		<footer class="site-footer">
+			<div class="container footer-inner">
+				<p class="footer-text">
+					<span>&copy; <span id="year"></span> Ko'charov Anvar.</span>
+					<span data-i18n="footer.text">Barcha huquqlar himoyalangan.</span>
+				</p>
+				<p class="footer-made" data-i18n="footer.made">
+					HTML, CSS, JavaScript va zamonaviy animatsiyalar yordamida yaratilgan portfolio.
+				</p>
+			</div>
+		</footer>
+	</div>
+</body>
+
+</html>
